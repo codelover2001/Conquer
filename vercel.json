@@ -1,0 +1,5 @@
+{
+  "installCommand": "pnpm install --registry=https://registry.npmjs.org/",
+  "buildCommand": "pnpm run build",
+  "framework": "vite"
+}
